@@ -2,16 +2,15 @@
 
 > 🎓 **计算机毕业设计 · java基于云平台的信息安全攻防实训平台**
 >
-> 本仓库只放**项目介绍 + 运行截图**（截图是站点带水印的原图，存在仓库 `images/` 里）。
+> 本仓库只放**项目介绍 + 运行截图**（截图存放在仓库 `images/` 目录）。
 >
-> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：[点我获取](https://geekcode.top/archives/java%E5%9F%BA%E4%BA%8E%E4%BA%91%E5%B9%B3%E5%8F%B0%E7%9A%84%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2%E5%AE%9E%E8%AE%AD%E5%B9%B3%E5%8F%B0?utm_source=github)**
+> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：请加微信 ir9372 获取**
 >
-> 💬 咨询微信：**ir9372**　|　🌐 更多项目：[极客代码 geekcode.top](https://geekcode.top/?utm_source=github)
+> 💬 咨询微信：**ir9372**（备注：项目名）
 >
-> 📌 项目详情页：<https://geekcode.top/archives/java%E5%9F%BA%E4%BA%8E%E4%BA%91%E5%B9%B3%E5%8F%B0%E7%9A%84%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2%E5%AE%9E%E8%AE%AD%E5%B9%B3%E5%8F%B0?utm_source=github>
+> 📌 更多项目欢迎加微信咨询
 
-
-<table><td width="230" align="center"><a href="https://geekcode.top/?utm_source=github"><img src="images/12.jpg" alt="微信名片" width="220"></a><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 点上方任意截图，直接跳到 <b>极客代码 geekcode.top</b> 详情页</td></table>
+<table><td width="230" align="center"><img src="images/12.jpg" alt="微信名片" width="220"><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 需要源码 / 部署 / 答疑，请扫码或搜索微信号 <b>ir9372</b></td></table>
 
 ---
 
@@ -193,28 +192,28 @@
 <h2>六、功能模块截图</h2>
 <h3>前台用户端</h3>
 <h4>前台-首页</h4>
-<p><a href="https://geekcode.top/archives/java%E5%9F%BA%E4%BA%8E%E4%BA%91%E5%B9%B3%E5%8F%B0%E7%9A%84%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2%E5%AE%9E%E8%AE%AD%E5%B9%B3%E5%8F%B0?utm_source=github" title="查看完整源码"><img src="images/01.jpg" alt="前台-首页"></a></p>
+<p><img src="images/01.jpg" alt="前台-首页"></p>
 <h4>前台-登录</h4>
-<p><a href="https://geekcode.top/archives/java%E5%9F%BA%E4%BA%8E%E4%BA%91%E5%B9%B3%E5%8F%B0%E7%9A%84%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2%E5%AE%9E%E8%AE%AD%E5%B9%B3%E5%8F%B0?utm_source=github" title="查看完整源码"><img src="images/02.jpg" alt="前台-登录"></a></p>
+<p><img src="images/02.jpg" alt="前台-登录"></p>
 <h4>前台-用户注册</h4>
-<p><a href="https://geekcode.top/archives/java%E5%9F%BA%E4%BA%8E%E4%BA%91%E5%B9%B3%E5%8F%B0%E7%9A%84%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2%E5%AE%9E%E8%AE%AD%E5%B9%B3%E5%8F%B0?utm_source=github" title="查看完整源码"><img src="images/03.jpg" alt="前台-用户注册"></a></p>
+<p><img src="images/03.jpg" alt="前台-用户注册"></p>
 <h3>后台管理端</h3>
 <h4>后台-成绩反馈</h4>
-<p><a href="https://geekcode.top/archives/java%E5%9F%BA%E4%BA%8E%E4%BA%91%E5%B9%B3%E5%8F%B0%E7%9A%84%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2%E5%AE%9E%E8%AE%AD%E5%B9%B3%E5%8F%B0?utm_source=github" title="查看完整源码"><img src="images/04.jpg" alt="后台-成绩反馈"></a></p>
+<p><img src="images/04.jpg" alt="后台-成绩反馈"></p>
 <h4>后台-登录页</h4>
-<p><a href="https://geekcode.top/archives/java%E5%9F%BA%E4%BA%8E%E4%BA%91%E5%B9%B3%E5%8F%B0%E7%9A%84%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2%E5%AE%9E%E8%AE%AD%E5%B9%B3%E5%8F%B0?utm_source=github" title="查看完整源码"><img src="images/05.jpg" alt="后台-登录页"></a></p>
+<p><img src="images/05.jpg" alt="后台-登录页"></p>
 <h4>后台-任务分类</h4>
-<p><a href="https://geekcode.top/archives/java%E5%9F%BA%E4%BA%8E%E4%BA%91%E5%B9%B3%E5%8F%B0%E7%9A%84%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2%E5%AE%9E%E8%AE%AD%E5%B9%B3%E5%8F%B0?utm_source=github" title="查看完整源码"><img src="images/06.jpg" alt="后台-任务分类"></a></p>
+<p><img src="images/06.jpg" alt="后台-任务分类"></p>
 <h4>后台-实训资讯</h4>
-<p><a href="https://geekcode.top/archives/java%E5%9F%BA%E4%BA%8E%E4%BA%91%E5%B9%B3%E5%8F%B0%E7%9A%84%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2%E5%AE%9E%E8%AE%AD%E5%B9%B3%E5%8F%B0?utm_source=github" title="查看完整源码"><img src="images/07.jpg" alt="后台-实训资讯"></a></p>
+<p><img src="images/07.jpg" alt="后台-实训资讯"></p>
 <h4>页面-首页</h4>
-<p><a href="https://geekcode.top/archives/java%E5%9F%BA%E4%BA%8E%E4%BA%91%E5%B9%B3%E5%8F%B0%E7%9A%84%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2%E5%AE%9E%E8%AE%AD%E5%B9%B3%E5%8F%B0?utm_source=github" title="查看完整源码"><img src="images/08.jpg" alt="页面-首页"></a></p>
+<p><img src="images/08.jpg" alt="页面-首页"></p>
 <h4>后台-用户</h4>
-<p><a href="https://geekcode.top/archives/java%E5%9F%BA%E4%BA%8E%E4%BA%91%E5%B9%B3%E5%8F%B0%E7%9A%84%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2%E5%AE%9E%E8%AE%AD%E5%B9%B3%E5%8F%B0?utm_source=github" title="查看完整源码"><img src="images/09.jpg" alt="后台-用户"></a></p>
+<p><img src="images/09.jpg" alt="后台-用户"></p>
 <h4>后台-资源共享</h4>
-<p><a href="https://geekcode.top/archives/java%E5%9F%BA%E4%BA%8E%E4%BA%91%E5%B9%B3%E5%8F%B0%E7%9A%84%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2%E5%AE%9E%E8%AE%AD%E5%B9%B3%E5%8F%B0?utm_source=github" title="查看完整源码"><img src="images/10.jpg" alt="后台-资源共享"></a></p>
+<p><img src="images/10.jpg" alt="后台-资源共享"></p>
 <h4>后台-资源共享评论</h4>
-<p><a href="https://geekcode.top/archives/java%E5%9F%BA%E4%BA%8E%E4%BA%91%E5%B9%B3%E5%8F%B0%E7%9A%84%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2%E5%AE%9E%E8%AE%AD%E5%B9%B3%E5%8F%B0?utm_source=github" title="查看完整源码"><img src="images/11.jpg" alt="后台-资源共享评论"></a></p>
+<p><img src="images/11.jpg" alt="后台-资源共享评论"></p>
 
 ---
 
@@ -223,9 +222,8 @@
 | 项目 | 说明 |
 | --- | --- |
 | 项目名 | java基于云平台的信息安全攻防实训平台 |
-| 运行截图 | 本文 11 张（站点带水印原图，仓库 `images/` 目录） |
-| 完整源码 | [https://geekcode.top/archives/java%E5%9F%BA%E4%BA%8E%E4%BA%91%E5%B9%B3%E5%8F%B0%E7%9A%84%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2%E5%AE%9E%E8%AE%AD%E5%B9%B3%E5%8F%B0?utm_source=github](https://geekcode.top/archives/java%E5%9F%BA%E4%BA%8E%E4%BA%91%E5%B9%B3%E5%8F%B0%E7%9A%84%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E6%94%BB%E9%98%B2%E5%AE%9E%E8%AE%AD%E5%B9%B3%E5%8F%B0?utm_source=github) |
-| 咨询微信 | **ir9372**（备注：jingpin-yuanma） |
-| 更多项目 | [极客代码 geekcode.top](https://geekcode.top/?utm_source=github) |
+| 运行截图 | 本文 11 张（仓库 `images/` 目录） |
+| 获取源码 | 加微信 **ir9372**（备注：项目名） |
+| 更多项目 | 加微信 **ir9372** 咨询 |
 
 > 需要源码、部署、改配置、跑不起来等问题，加微信 ir9372 沟通，说明项目名即可。
